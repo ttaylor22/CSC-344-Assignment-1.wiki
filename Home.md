@@ -1,0 +1,3 @@
+The program reads all the file names in a user-provided directory and stores them in a data structure prefix tree known as a trie. After reading the filenames, the user will be asked to provide the beginning of a filename they are interested in. The output will be all filenames which match that prefix. The program will continue to ask for beginnings of filenames until an empty string is entered.
+
+[http://danielschlegel.org/wp/teaching/csc344-spring-2017/csc344-assignment-1/](http://danielschlegel.org/wp/teaching/csc344-spring-2017/csc344-assignment-1/)
